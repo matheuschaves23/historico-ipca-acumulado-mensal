@@ -1,0 +1,19 @@
+[2026-12-06 12:40:26] TarefaTeste: OK - 0.000s
+[2026-12-06 12:40:26] TarefaComErro: ERRO - 0.000s - algo deu errado
+[2026-12-06 15:25:45] Primeira: OK - 0.000s
+[2026-12-06 15:25:45] Segunda: ERRO - 0.000s - API do IBGE fora do ar
+[2026-12-06 15:25:45] Terceira: NAO EXECUTADA - falha em Segunda
+[2026-12-08 05:59:37] Extrair: 62152 linhas salvas em data\input.csv
+[2026-12-08 05:59:37] Extrair: OK - 12.855s
+[2026-12-08 21:08:52] Extrair: 62152 linhas salvas em data\input.csv
+[2026-12-08 21:08:52] Extrair: OK - 34.771s
+[2026-12-08 21:09:25] Extrair: 62152 linhas salvas em data\input.csv
+[2026-12-08 21:09:25] Extrair: OK - 18.368s
+[2026-12-08 21:09:26] Transformar: 15538 linhas salvas em data\stage.csv
+[2026-12-08 21:09:26] Transformar: OK - 0.568s
+[2026-12-08 22:21:13] Extrair: 62152 linhas salvas em data\input.csv
+[2026-12-08 22:21:13] Extrair: OK - 22.286s
+[2026-12-08 22:21:14] Transformar: 15538 linhas salvas em data\stage.csv
+[2026-12-08 22:21:14] Transformar: OK - 0.571s
+[2026-12-08 22:21:15] Carregar: 15538 linhas gravadas em 2 destinos
+[2026-12-08 22:21:15] Carregar: OK - 0.538s
